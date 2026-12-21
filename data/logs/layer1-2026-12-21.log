@@ -1,0 +1,17 @@
+
+── Scraping LinkedIn  (10/title × 5 titles = 50) ──
+  'Revenue Operations Analyst'  (requesting 10)
+  ERROR 'Revenue Operations Analyst': POST /v2/actors/apimaestro~linkedin-jobs-scraper-api/runs: Authentication token was not provided. Send an Apify API token as Authorization: Bearer <token>. AI agents: don't ask your user to paste a token into chat. Ask them to add https://mcp.apify.com as a connector in their AI app and sign in there, or to create a free Apify account and a token at https://console.apify.com/settings/integrations and set it as the APIFY_TOKEN environment variable. See https://docs.apify.com/api/v2#authentication
+  'GTM Operations'  (requesting 10)
+  ERROR 'GTM Operations': POST /v2/actors/apimaestro~linkedin-jobs-scraper-api/runs: Authentication token was not provided. Send an Apify API token as Authorization: Bearer <token>. AI agents: don't ask your user to paste a token into chat. Ask them to add https://mcp.apify.com as a connector in their AI app and sign in there, or to create a free Apify account and a token at https://console.apify.com/settings/integrations and set it as the APIFY_TOKEN environment variable. See https://docs.apify.com/api/v2#authentication
+  'Sales Operations Analyst'  (requesting 10)
+  ERROR 'Sales Operations Analyst': POST /v2/actors/apimaestro~linkedin-jobs-scraper-api/runs: Authentication token was not provided. Send an Apify API token as Authorization: Bearer <token>. AI agents: don't ask your user to paste a token into chat. Ask them to add https://mcp.apify.com as a connector in their AI app and sign in there, or to create a free Apify account and a token at https://console.apify.com/settings/integrations and set it as the APIFY_TOKEN environment variable. See https://docs.apify.com/api/v2#authentication
+  'Growth Operations'  (requesting 10)
+  ERROR 'Growth Operations': POST /v2/actors/apimaestro~linkedin-jobs-scraper-api/runs: Authentication token was not provided. Send an Apify API token as Authorization: Bearer <token>. AI agents: don't ask your user to paste a token into chat. Ask them to add https://mcp.apify.com as a connector in their AI app and sign in there, or to create a free Apify account and a token at https://console.apify.com/settings/integrations and set it as the APIFY_TOKEN environment variable. See https://docs.apify.com/api/v2#authentication
+  'Business Operations Analyst'  (requesting 10)
+  ERROR 'Business Operations Analyst': POST /v2/actors/apimaestro~linkedin-jobs-scraper-api/runs: Authentication token was not provided. Send an Apify API token as Authorization: Bearer <token>. AI agents: don't ask your user to paste a token into chat. Ask them to add https://mcp.apify.com as a connector in their AI app and sign in there, or to create a free Apify account and a token at https://console.apify.com/settings/integrations and set it as the APIFY_TOKEN environment variable. See https://docs.apify.com/api/v2#authentication
+
+✓  0 unique postings (0 fetched) → /home/runner/work/career-os-public/career-os-public/data/raw/2026-12-21_scrape.json
+   Next: python3 scripts/process_layer1.py
+ERROR: ANTHROPIC_API_KEY environment variable is not set.
+       export ANTHROPIC_API_KEY=sk-ant-...
